@@ -53,17 +53,6 @@ git clone https://github.com/username/dotmail-generator.git
 open index.html
 # atau klik dua kali file index.html
 ```
----
-
-## 📂 Struktur File
-
-```
-dotmail-generator/
-├── index.html    # Markup utama & struktur UI
-├── style.css     # Styling lengkap (dark mode, responsif)
-├── app.js        # Logika generator, export, share, history
-└── README.md     # Dokumentasi ini
-```
 
 ---
 
@@ -74,22 +63,6 @@ dotmail-generator/
 - **Tanpa framework** — zero dependencies kecuali dua library CDN untuk export:
   - [jsPDF](https://github.com/parallax/jsPDF) — export PDF
   - [SheetJS](https://sheetjs.com/) — export Excel
-
----
-
-## 🔧 Kustomisasi
-
-### Tambah Domain Baru
-Edit bagian `<select id="domainSelect">` di `index.html`:
-```html
-<option value="@perusahaan.com">@perusahaan.com</option>
-```
-
-### Ubah Warna Aksen
-Edit variabel CSS di `style.css`:
-```css
---accent: #6366f1;   /* Ubah ke warna yang diinginkan */
-```
 
 ---
 
